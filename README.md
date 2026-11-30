@@ -29,7 +29,6 @@ I started in web development and architecture, trained as an artist, and still d
 - Managed partner development for thermostats with **LG** and **Schneider Electric**
 - Worked on Apple HomeView and the Apple Home Collection
 - Partnered across Industrial Design, Human Interface, hardware, software, Operations, Marcom, and Product Marketing
-- Named on U.S. Patent **12,587,902**: *Message redundancy between user devices*
 
 **Senior Product Manager — Retail Special Projects**  
 *April 2021–November 2022*
@@ -82,7 +81,6 @@ I started in web development and architecture, trained as an artist, and still d
 
 ## Patents
 
-- **U.S. Patent 12,587,902** — [Message redundancy between user devices](https://patents.google.com/patent/US12587902B2)
 - **U.S. Patent 12,474,589** — [Techniques for receiving user information and/or device fit information](https://patents.google.com/patent/US12474589B2)
 
 ## Talks
